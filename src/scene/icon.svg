@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+ <title>发点猫猫照片</title>
+ <defs>
+  <linearGradient id="sunset" x2=".25" y2="1"><stop stop-color="#ffbc68"/><stop offset="1" stop-color="#ff7843"/></linearGradient>
+  <linearGradient id="sky" x2=".15" y2="1"><stop stop-color="#ffde8c"/><stop offset="1" stop-color="#ffb456"/></linearGradient>
+  <path id="spark" d="M0-24 Q2-3 18 0 Q2 3 0 24 Q-2 3 -18 0 Q-2 -3 0 -24"/>
+  <path id="head" d="M106 227Q105 135 128 101Q140 86 204 148 Q256 136 307 148 Q372 86 384 101 Q407 135 406 227 C459 351 354 372 256 372 C158 372 53 351 106 227Z"/>
+  <clipPath id="cat"><use href="#head"/></clipPath>
+  <g id="paw" stroke-linecap="round" stroke-linejoin="round" fill="#fff8de">
+   <path d="M-46 4Q-48-39-6-42 Q44-47 46 1 Q51 35 19 41 Q-45 51-46 4Z" stroke="#65351e" stroke-width="12"/>
+   <path d="M-12 37 L-14 20 M14 38 L12 20" fill="none" stroke="#a26942" stroke-width="6"/>
+  </g>
+ </defs>
+ <rect width="512" height="512" fill="url(#sunset)"/>
+ <g id="art">
+  <g transform="rotate(-5 256 256)">
+   <rect x="78" y="98" width="356" height="365" rx="39" fill="#ce5429" opacity=".38"/>
+   <rect x="78" y="87" width="356" height="365" rx="39" fill="#fffdf2"/>
+   <rect x="108" y="119" width="296" height="273" rx="23" fill="url(#sky)"/>
+   <path d="M196 421h120" fill="none" stroke="#ffd5a2" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(-5 256 256) translate(0 -9)">
+   <use href="#head" fill="#fff8de"/>
+   <g clip-path="url(#cat)">
+    <path d="M72 296 Q202 248 222 109 H56 Z M290 109 Q306 238 439 281 V64 Z" fill="#ffa445"/>
+    <path d="M130 202 Q130 167 140 139 Q169 161 176 175 Z M336 175 Q343 161 372 139 Q382 167 382 202 Z" fill="#f87859"/>
+    <path d="M233 117 Q231 185 243 190 Q255 191 251 117 M265 117 Q261 183 273 179 Q286 176 280 118" fill="#ffc471"/>
+   </g>
+   <use href="#head" fill="none" stroke="#65351e" stroke-width="14" stroke-linejoin="round"/>
+   <g fill="#5c2f1e">
+    <ellipse cx="186" cy="252" rx="16" ry="23"/><ellipse cx="326" cy="252" rx="16" ry="23"/>
+    <path d="M240 270 Q237 260 256 260 Q275 260 272 270 Q255 296 240 270"/>
+   </g>
+   <g fill="#fff"><circle cx="181" cy="244" r="5.5"/><circle cx="321" cy="244" r="5.5"/></g>
+   <path d="M225 293Q241 312 256 283Q271 312 287 293" fill="none" stroke="#5c2f1e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+   <g fill="#ff997b"><ellipse cx="151" cy="288" rx="23" ry="13"/><ellipse cx="361" cy="288" rx="23" ry="13"/></g>
+   <path d="M109 277L69 271 M107 298L72 307 M403 277L443 271 M405 298L440 307" fill="none" stroke="#65351e" stroke-width="9" stroke-linecap="round"/>
+   <use href="#paw" x="164" y="369"/><use href="#paw" x="348" y="369"/>
+  </g>
+  <g fill="#fff6c2"><use href="#spark" x="65" y="83"/><use href="#spark" x="447" y="343"/><circle cx="91" cy="68" r="6"/><circle cx="449" cy="105" r="9"/></g>
+ </g>
+</svg>

@@ -1,0 +1,202 @@
+.ct-passport,
+.ct-backup {
+  box-sizing: border-box;
+  color: #50382b;
+  text-align: center;
+  font:
+    15px/1.55 'PingFang SC',
+    'Microsoft YaHei',
+    sans-serif;
+}
+.ct-passport {
+  min-height: 100%;
+  padding: max(env(safe-area-inset-top), 10px) 0 max(env(safe-area-inset-bottom), 26px);
+  background-color: #fff6df;
+  background-image:
+    linear-gradient(90deg, var(--check) 50%, transparent 50%),
+    linear-gradient(var(--check) 50%, transparent 50%);
+  background-size: 34px 34px;
+  transition: background-color 0.3s;
+}
+.ct-passport [hidden],
+.ct-backup [hidden] {
+  display: none !important;
+}
+.ct-passport button,
+.ct-backup button {
+  appearance: none;
+  cursor: pointer;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  padding: 0;
+  background: none;
+}
+.ct-passport svg,
+.ct-backup svg {
+  width: 20px;
+  height: 20px;
+}
+.ct-passport header {
+  position: relative;
+  display: grid;
+  grid-template-columns: 42px 1fr 42px;
+  align-items: center;
+  margin: 0 auto 33px;
+  width: calc(100% - 28px);
+  max-width: 380px;
+  font-size: 17px;
+}
+.ct-passport header button {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fffdf5e6;
+}
+.ct-ticket {
+  width: 86%;
+  max-width: 352px;
+  margin: 0 auto 16px;
+  position: relative;
+  aspect-ratio: 330/504;
+  filter: drop-shadow(0 8px 10px #7b430f23);
+}
+.ct-ticket::before {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  top: -10px;
+  left: 32%;
+  width: 36%;
+  height: 27px;
+  background: repeating-linear-gradient(45deg, #ffcb69cf 0 7px, #ffe29ecc 7px 14px);
+  transform: rotate(-5deg);
+  z-index: 1;
+}
+.ct-ticket span {
+  display: grid;
+  place-items: center;
+  background: #fffef6;
+  border-radius: 24px;
+  position: absolute;
+  inset: 0;
+}
+.ct-ticket img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  -webkit-touch-callout: default;
+  user-select: auto;
+  -webkit-user-select: auto;
+}
+.ct-passport strong {
+  font-size: 14px;
+}
+.ct-tones {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  margin: 3px auto 14px;
+}
+.ct-tones button {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.ct-tones button::before {
+  content: '';
+  background: var(--ink);
+  width: 26px;
+  height: 26px;
+  border: 3px solid white;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px #7143101a;
+  box-sizing: content-box;
+}
+.ct-tones [aria-pressed='true']::before {
+  outline: 2px solid #774a30;
+}
+.ct-passport .ct-actions,
+.ct-backup .ct-actions {
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  max-width: 340px;
+}
+.ct-passport .ct-actions {
+  width: 83%;
+}
+.ct-passport .ct-actions a,
+.ct-backup .ct-actions a,
+.ct-passport .ct-actions button,
+.ct-backup .ct-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 14px;
+  box-sizing: border-box;
+  min-height: 44px;
+  font-weight: 700;
+  gap: 6px;
+  border-radius: 28px;
+  line-height: 1.2;
+  text-decoration: none;
+  flex: auto;
+  background: #fffaf0;
+  box-shadow: 0 3px #d29b7059;
+  color: #9e491a;
+}
+.ct-passport .ct-actions a,
+.ct-backup .ct-actions a {
+  background: #ef7439;
+  box-shadow: 0 3px #ca5624;
+  color: white;
+}
+.ct-passport .ct-actions [aria-disabled='true'] {
+  pointer-events: none;
+  opacity: 0.6;
+}
+.ct-passport p {
+  color: #754528;
+  font-size: 12px;
+  margin: 16px 0 0;
+}
+.ct-backup {
+  z-index: 999;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  height: fit-content;
+  width: min(90%, 340px);
+  padding: 24px 18px 14px;
+  background: #fffaf1;
+  border: 1px solid #f2e3d5;
+  border-radius: 26px;
+  box-shadow: 0 6px 40px #49362821;
+}
+.ct-backup::backdrop {
+  background: #281a1266;
+}
+.ct-backup strong {
+  font-size: 19px;
+}
+.ct-backup p {
+  font-size: 14px;
+  margin: 14px 0 20px;
+}
+.ct-backup progress {
+  width: 90%;
+  accent-color: #ef7439;
+}
+.ct-backup .ct-close {
+  display: block;
+  margin: 16px auto 0;
+  min-width: 80px;
+  min-height: 44px;
+}

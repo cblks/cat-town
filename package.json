@@ -1,0 +1,25 @@
+{
+  "name": "cat-town",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/serve.mjs",
+    "test": "node --test test/*.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.15",
+    "exifr": "^7.1.3",
+    "fflate": "^0.8.4",
+    "jpeg-js": "^0.4.4",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.3"
+  }
+}

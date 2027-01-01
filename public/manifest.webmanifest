@@ -1,0 +1,5 @@
+{
+ "id":"/","lang":"zh-CN","name":"发点猫猫照片","short_name":"发点猫猫照片","scope":"/","start_url":"/","display":"standalone","theme_color":"#fff0d3","background_color":"#fffbf4",
+ "icons":[{"src":"/icons/192.png","type":"image/png","sizes":"192x192"},{"src":"/icons/512.png","type":"image/png","sizes":"512x512"},{"src":"/icons/maskable.png","type":"image/png","sizes":"512x512","purpose":"maskable"}],
+ "shortcuts":[{"name":"晒晒猫","url":"/#new"},{"name":"我家猫猫","url":"/#mine"}]
+}

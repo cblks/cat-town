@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" class="town" aria-hidden="true">
+<defs>
+<linearGradient id="town-sky" x2="0" y2="1"><stop stop-color="#FFEFCD"/><stop offset=".73" stop-color="#fff6db"/></linearGradient>
+<pattern id="town-t" width="8" height="5" patternUnits="userSpaceOnUse"><path d="M0 0q4 7 8 0" fill="none" stroke="#b34223" opacity=".28"/></pattern>
+<g id="town-pine"><path d="M0 0q-15-2-5-26Q1-42 6-25Q15 0 0 0Z" fill="var(--pine,#709674)"/><path d="M0 5v-20m-3 6 3 3" fill="none" stroke="var(--trunk,#6f6140)" stroke-width="1.5"/></g>
+<g id="town-house" stroke-linejoin="round"><path d="M-21 0v-24L-8-40l15 17v23" fill="var(--wall,#fffbe5)"/><path d="M7 0v-24h23V0" fill="var(--wallShade,#ffd599)"/><path d="M14-35v-9h5v10" fill="var(--stack,#d78048)"/><path d="M-23-23l15-18H17L32-23H7L-8-41" fill="var(--roof,#ee8753)" stroke="var(--roofEdge,#d86a43)" stroke-width="2"/><path d="M-8-41h25l15 18H7Z" fill="url(#town-t)"/><path d="M-14 0v-12a5 5 0 0 1 10 0V0" fill="var(--door,#ae6744)"/><circle cx="-9" cy="-24" r="3.5" fill="#7a9c9a"/><path d="M12-16h6v8h-6zm11 0h5v8h-5z" fill="#b87646"/><g opacity="var(--lamps,0)">
+<circle cx="-9" cy="-24" r="15" fill="url(#town-halo)"/>
+<circle cx="20" cy="-11" r="23" fill="url(#town-halo)"/>
+<circle cx="-9" cy="-24" r="3.5" fill="#fffaae"/>
+<path d="M12-16h6v8h-6zm11 0h5v8h-5z" fill="#ffeb98"/>
+<path d="M-13-24h8m-4-4v8M12-13h16" stroke="#b07958" opacity=".6" stroke-width=".9"/>
+</g></g>
+<g id="town-f"><path d="M0 0l2 9" stroke="#7e9749" stroke-width="1.3"/><path d="M0 0C-9-3-5-9-1-4Q0-12 3-5Q10-5 4 0Q8 5 1 3Q-3 8-3 2Q-9 3 0 0" fill="#fffdf1"/><circle r="2.1" fill="#efaa35"/></g>
+<g id="town-cat" stroke="#674233" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-14-39Q-23-32-22-19Q-30-2-14 0H14Q30-2 22-19Q23-32 14-39" />
+<path d="M-23-65Q-23-84-19-83L-6-73Q1-75 9-73L21-82Q24-83 24-65Q37-35 0-35Q-37-35-23-65Z" />
+</g>
+<linearGradient id="town-nightSky" x2="0" y2="1">
+<stop stop-color="#20274c"/><stop offset=".43" stop-color="#49518c"/><stop offset=".69" stop-color="#967baa"/><stop offset="1" stop-color="#f7ac89"/>
+</linearGradient>
+<radialGradient id="town-halo"><stop stop-color="#ffdb89" stop-opacity=".58"/><stop offset="1" stop-color="#ffc785" stop-opacity="0"/></radialGradient>
+<path id="town-twinkle" d="M0 -5 Q.8 -.6 4 0 Q.8 .6 0 5 Q-.8 .6 -4 0 Q-.8 -.6 0 -5Z"/>
+<g id="town-bug"><circle r="7" fill="url(#town-halo)"/><circle r="1.35" fill="#ffef98"/></g>
+<linearGradient id="town-meteorTrail" x1="0%" y1="100%" x2="100%" y2="0%">
+  <stop stop-color="#fff7ac"/><stop offset="1" stop-color="#ffefbe" stop-opacity="0"/>
+</linearGradient>
+<pattern id="town-raindrops" width="71" height="69" patternUnits="userSpaceOnUse">
+  <path d="M19 12l-2 5 M51 22l-3 7 M43 57l-2 4 M9 41l-2 7 M68 45l-2 4" stroke="var(--rain-color,#7fa9b2)" stroke-linecap="round" stroke-width="1.45"/>
+</pattern>
+<linearGradient id="town-drizzle" x2="0" y2="1"><stop stop-color="#7f94de" stop-opacity=".33"/><stop offset="1" stop-color="#d6e1f2" stop-opacity=".12"/></linearGradient>
+<g id="town-lantern">
+  <circle r="18" fill="url(#town-halo)"/>
+  <path d="M0-14V10" stroke="#884536" stroke-width="1.2"/>
+  <path d="M0 6v6" stroke="#ee6a44" stroke-width="2"/>
+  <path d="M-3-6H3M-3 6H3M-1 9H1" stroke="#ffcc54" stroke-width="2"/>
+  <ellipse rx="8" ry="5.5" fill="#ed5643"/>
+  <ellipse rx="4" ry="5.5" fill="#ff824d" stroke="#ffbd56"/>
+</g>
+<g id="town-hat" stroke="#724938" stroke-width="1.45" stroke-linejoin="round">
+  <path d="M-13 0 Q-6 -20 4 -18 Q16 -19 20 -5 Q14 -8 10 -6 L13 0 Z" fill="#e15a44"/>
+  <rect x="-15" y="-2" width="30" height="6" rx="3" fill="#fff8e1"/>
+  <circle cx="20" cy="-5" r="4.5" fill="#fff8e1"/>
+</g>
+<filter id="town-grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#town-sky)" d="M0 0H400V210H0z"/>
+<g class="evening">
+<path fill="url(#town-nightSky)" d="M0 0H400V210H0z"/>
+<g fill="#fff0be">
+<g class="stars s1">
+<use href="#town-twinkle" x="243" y="32"/><use href="#town-twinkle" x="358" y="80"/><use href="#town-twinkle" x="174" y="97"/>
+<use href="#town-twinkle" x="106" y="14"/><use href="#town-twinkle" x="275" y="78"/>
+</g>
+<g class="stars s2">
+<use href="#town-twinkle" x="371" y="25"/><use href="#town-twinkle" x="211" y="83"/><use href="#town-twinkle" x="16" y="23"/><use href="#town-twinkle" x="278" y="13"/><use href="#town-twinkle" x="143" y="132"/>
+</g>
+<g fill="#f9e7d1">
+<circle cx="16" cy="96" r="1"/><circle cx="45" cy="18" r="1.5"/><circle cx="76" cy="109" r="1"/><circle cx="152" cy="15" r="1"/><circle cx="211" cy="13" r="1.3"/><circle cx="260" cy="51" r="1.1"/><circle cx="261" cy="24" r="1"/><circle cx="180" cy="69" r="1.2"/><circle cx="196" cy="117" r="1.3"/><circle cx="234" cy="98" r="1"/><circle cx="252" cy="89" r="1.2"/><circle cx="282" cy="33" r="1.3"/><circle cx="324" cy="16" r="1.1"/><circle cx="345" cy="35" r="1.4"/><circle cx="369" cy="96" r="1.1"/><circle cx="378" cy="51" r="1"/><circle cx="351" cy="55" r="1"/><circle cx="386" cy="13" r="1.1"/><circle cx="232" cy="53" r="1.3"/><circle cx="167" cy="115" r="1.3"/><circle cx="299" cy="86" r="1"/>
+</g></g>
+<g class="meteor">
+  <path d="M0 0L61-35L2 2Z" fill="url(#town-meteorTrail)"/>
+  <circle r="10" fill="url(#town-halo)"/>
+  <use href="#town-twinkle" fill="#fff8cf"/>
+</g>
+<g class="moon" transform="translate(317 58)">
+<circle r="51" fill="url(#town-halo)"/>
+<path d="M6-23C-18-23-27 3-11 17C3 29 23 17 24 3C5 11-6-9 6-23Z" fill="#fff2ad" stroke="#ffdb84" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M-12 2q2 3 5 0m3 7q2 3 5 0" fill="none" stroke="#986048" stroke-width="1.6" stroke-linecap="round"/>
+<ellipse cx="-10" cy="8" rx="3.7" ry="2" fill="#ffb588" transform="rotate(28 -10 8)"/>
+<use href="#town-twinkle" transform="translate(15 -11) scale(1.25)" fill="#ffdf84"/>
+</g>
+</g>
+<path class="rainArt" d="M0 0H400V181H0Z" fill="url(#town-drizzle)"/>
+<g class="clouds" fill="#fffdf4">
+<path class="cloud one" d="M223 81q-3-9 8-10 6-19 23-8 4-3 9 6 14-1 12 10Z"/>
+<path class="cloud two" d="M352 80q-4-11 13-12 4-16 16-14 10 0 14 14l8-1v17Z"/>
+<path class="cloud three" d="M163 125q1-9 12-8 12-24 24-4 12-5 15 6Z"/>
+</g>
+<g class="daylight sun" transform="translate(317 61)" fill="#ffbd44" stroke="#ffb23f" stroke-linecap="round" stroke-width="2.5">
+<path d="M0-23v-5m0 51v5m23-28h5m-51 0h-5m44-16 4-4m-36 36-4 4m36-4 4 4m-36-36-4-4"/>
+<circle r="17" stroke="none"/><path d="M-7-1v1M7-1v1m-9 3q2 3 4 0" fill="none" stroke="#8e512b" stroke-width="1.6"/><path d="M-11 4h2M9 4h2" stroke="#f68d44" stroke-width="3"/>
+</g>
+<path class="daylight" d="M198 92q6-2 8 3 1-6 7-6m10 11q4-2 6 2 1-4 5-4" fill="none" stroke="#a67446" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M0 162Q50 134 118 160Q180 126 234 146Q281 98 342 124Q392 96 400 103V210H0" fill="#cacf94"/>
+<use href="#town-pine" transform="translate(378 138) scale(1.3)"/><use href="#town-house" transform="translate(344 134) scale(.77)"/><use href="#town-pine" transform="translate(310 142) scale(.7)"/>
+<path d="M0 181Q82 119 225 160Q292 129 400 135V210H0" fill="#aac389"/>
+<use href="#town-pine" transform="translate(168 162) scale(1.1)"/><use href="#town-house" transform="translate(195 155) scale(.69)"/><use href="#town-pine" transform="translate(226 157) scale(.9)"/><use href="#town-house" transform="translate(257 151) scale(1.18)"/>
+<use href="#town-pine" transform="translate(390 172) scale(1.7)"/>
+<path d="M0 170Q91 148 169 167Q231 133 325 165L400 154V210H0" fill="#c5d585"/>
+<path d="M241 151Q187 160 209 169Q224 178 151 193L201 200Q259 178 227 168Q211 161 246 151" fill="#ffdfa0"/>
+<path d="M0 180Q67 146 171 180Q207 193 262 168Q341 140 400 158V210H0Z" fill="#98ba71"/>
+<g fill="#739953"><path d="M0 180v-38q10-13 20 2 9-5 11 10 11-8 16 8 14-6 13 10M400 182v-44q-14-12-21 8-15-6-19 12-16-5-16 8Z"/></g>
+<g class="newYear">
+  <use href="#town-lantern" transform="translate(232 138) scale(.78)"/>
+  <use href="#town-lantern" transform="translate(180 147) scale(.58)"/>
+  <g fill="#ffca4a">
+    <use href="#town-twinkle" transform="translate(249 93) scale(.78)"/>
+    <use href="#town-twinkle" transform="translate(198 108) scale(.63)"/>
+  </g>
+</g>
+<g class="winter">
+  <path d="M375 136q11 5 22 0m4 8q-17 6-28 1" stroke="#ffe8a5" fill="none"/>
+  <circle cx="376" cy="137" r="2.4" fill="#ff8053"/><circle cx="386" cy="139" r="2.2" fill="#fbea8e"/>
+  <circle cx="397" cy="136" r="2.5" fill="#ff8f5a"/><circle cx="393" cy="146" r="2" fill="#ff6e55"/>
+  <circle cx="381" cy="147" r="2.7" fill="#ffe994"/>
+  <use href="#town-twinkle" x="389" y="118" fill="#ffd86e"/>
+</g>
+<g class="rainArt" transform="translate(0 -3)">
+  <path d="M319 49Q320 122 319 137Q318 147 311 143Q307 140 309 135" stroke="#6c4835" fill="none" stroke-width="3.3" stroke-linecap="round"/>
+  <g stroke="#874434" stroke-width="1.65" stroke-linejoin="round">
+    <path d="M250 92Q262 55 319 54Q376 55 388 92Q370 83 354 92Q335 83 319 92Q301 83 285 92Q266 83 250 92Z" fill="#ef7650"/>
+    <path d="M250 92Q262 55 319 54Q290 60 285 92Q266 83 250 92ZM319 54Q348 60 354 92Q335 83 319 92Z" fill="#ffe398"/>
+    <path d="M319 54v38"/>
+  </g>
+  <path d="M260 80Q268 67 286 63" stroke="#fff2ce" stroke-linecap="round" fill="none" stroke-width="3"/>
+  <path d="M301 80c-12-5-4-12 0-6 5-6 11 1 0 6Z" fill="#ffe6c3"/>
+</g>
+<g transform="translate(294 178) rotate(-6) scale(1.05)">
+<use href="#town-cat" fill="#fead50"/>
+<path d="M-9-72q2 15 5-1m5 0q2 19 6 0M-24-57q16 0-1 6m50-6q-14 0 0 6M-20-27q21 3-2 7m44-7q-20 6 1 7" fill="#de772f"/>
+<g class="tail tail-orange" fill="none" stroke-linecap="round">
+ <defs><path id="town-tail-orange" d="M-8 -6C-26 -2 -49 -2 -46 -18">
+ <animate attributeName="d" dur="9.8s" repeatCount="indefinite" calcMode="spline"
+   keyTimes="0;.10;.185;.26;.335;.41;1" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"
+   values="M-8 -6C-26 -2 -49 -2 -46 -18;M-8 -6C-26 -2 -49 -2 -46 -18;M-8 -6C-28 -3 -48 -10 -36 -27;M-8 -6C-26 -1 -48 0 -50 -13;M-8 -6C-28 -1 -50 -8 -43 -22;M-8 -6C-26 -2 -49 -2 -46 -18;M-8 -6C-26 -2 -49 -2 -46 -18"/>
+ </path></defs>
+ <use href="#town-tail-orange" stroke="#674233" stroke-width="12"/>
+ <use href="#town-tail-orange" stroke="#fead50" stroke-width="8"/>
+ <use href="#town-tail-orange" stroke="#de772f" stroke-width="8" stroke-dasharray="0 15 4 6 4 100" stroke-linecap="butt"/>
+</g>
+</g>
+<g transform="translate(343 179) rotate(6) scale(.85)">
+<use href="#town-cat" fill="#fffdf5"/>
+<path d="M-22-65Q-22-84-19-82L-6-72Q1-74 9-72L21-81Q24-82 23-65Q30-43 12-40Q-2-39-10-53Q-12-42-23-46Q-28-53-22-65M3-34Q20-37 21-14Q-6-9 3-34" fill="#514442"/>
+<g class="tail tail-milk" fill="none" stroke-linecap="round">
+ <defs><path id="town-tail-milk" d="M10 -7C26 -4 43 -4 44 -17">
+ <animate attributeName="d" dur="11.6s" repeatCount="indefinite" calcMode="spline"
+   keyTimes="0;.43;.51;.57;.64;.69;1" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"
+   values="M10 -7C26 -4 43 -4 44 -17;M10 -7C26 -4 43 -4 44 -17;M10 -7C29 -5 47 -15 34 -26;M10 -7C26 -3 43 -3 45 -14;M10 -7C28 -4 44 -10 40 -22;M10 -7C26 -4 43 -4 44 -17;M10 -7C26 -4 43 -4 44 -17"/>
+ </path></defs>
+ <use href="#town-tail-milk" stroke="#514442" stroke-width="11"/>
+</g>
+</g>
+<g class="winter hats">
+  <use href="#town-hat" transform="translate(304 98) rotate(18)"/>
+  <use href="#town-hat" transform="translate(347 116) rotate(-13) scale(.9)"/>
+</g>
+<g class="rainArt rainLines" opacity=".45">
+  <rect x="-12" y="-69" width="480" height="247" fill="url(#town-raindrops)"/>
+</g>
+<path d="M0 175Q49 153 114 178Q179 206 265 181Q362 170 400 166V210H0" fill="#b7ce77"/>
+<g stroke="#86a353" stroke-width="2" fill="none" stroke-linecap="round"><path d="M95 174l-3-5m7 5 2-4m-41 9-3-5m7 4 1-4m78 13-2-3m97 4-4-4m7 4 1-5m91-1-2-4m5 4 2-5m34-3 1-6m3 5 4-5"/></g>
+<use href="#town-f" x="20" y="154"/><use href="#town-f" x="42" y="172"/><use href="#town-f" x="118" y="174"/><use href="#town-f" x="261" y="179"/><use href="#town-f" x="316" y="182"/><use href="#town-f" x="389" y="166"/>
+<g fill="#ffbf36"><circle cx="78" cy="169" r="3"/><circle cx="29" cy="173" r="4"/><circle cx="160" cy="182" r="3"/><circle cx="273" cy="175" r="3"/><circle cx="364" cy="182" r="4"/></g>
+<g class="evening">
+<g class="fireflies"><use href="#town-bug" x="66" y="155"/><use href="#town-bug" x="241" y="167"/><use href="#town-bug" x="364" y="172"/></g>
+<g class="fireflies later"><use href="#town-bug" x="120" y="165"/><use href="#town-bug" x="197" y="178"/><use href="#town-bug" x="383" y="142"/></g>
+</g>
+<rect width="400" height="210" filter="url(#town-grain)" opacity=".09" class="town-grain"/>
+<path d="M0 187Q65 175 141 190T277 191Q352 183 400 188V211H0" fill="var(--bg)"/>
+</svg>

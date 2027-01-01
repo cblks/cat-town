@@ -1,0 +1,427 @@
+.hero .town {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+}
+.banner .town {
+  height: auto;
+  top: 77%;
+  transform: translateY(-77%);
+}
+.skyButton {
+  position: absolute;
+  left: 70.5%;
+  top: 12%;
+  width: 17.5%;
+  height: 34%;
+  z-index: 1;
+  border-radius: 50%;
+}
+.skyButton:focus-visible {
+  outline: 1.5px dashed #ed9958;
+  outline-offset: 1px;
+}
+.town .evening,
+.night .town .daylight {
+  opacity: 0;
+}
+.night .town .evening {
+  opacity: 1;
+}
+.town .cloud {
+  animation: drift 20s ease-in-out infinite alternate;
+}
+.town .two {
+  animation-duration: 24s;
+  animation-delay: -12s;
+  --left: -10px;
+  --right: 24px;
+}
+.town .three {
+  animation-duration: 27s;
+  animation-delay: -9s;
+  --left: -37px;
+  --right: 36px;
+}
+.town .one {
+  animation-delay: -8s;
+  --left: -36px;
+  --right: 24px;
+}
+@keyframes drift {
+  from {
+    transform: translateX(var(--left));
+  }
+  to {
+    transform: translateX(var(--right));
+  }
+}
+.night .town .clouds {
+  fill: #babbe6;
+  opacity: 0.24;
+}
+.night .town .stars {
+  animation: glimmer 3.9s ease-in-out infinite alternate;
+}
+.night .town .s2 {
+  animation-duration: 2.85s;
+  animation-delay: -2.3s;
+}
+@keyframes glimmer {
+  0% {
+    opacity: 0.46;
+  }
+  80%,
+  100% {
+    opacity: 1;
+  }
+}
+.night .town .fireflies {
+  animation: firefly 6.8s ease-in-out infinite alternate;
+}
+.night .town .later {
+  animation-delay: -5.1s;
+  animation-duration: 8.9s;
+}
+@keyframes firefly {
+  0% {
+    transform: translate(0, 2px);
+    opacity: 0.3;
+  }
+  35% {
+    transform: translate(-4px, -7px);
+    opacity: 1;
+  }
+  65% {
+    transform: translate(2px, -5px);
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate(6px, -11px);
+    opacity: 0.97;
+  }
+}
+.town.rest * {
+  animation-play-state: paused !important;
+}
+.night .town [fill='#cacf94'] {
+  fill: #7376a3;
+}
+.night .town [fill='#aac389'] {
+  fill: #535e8c;
+}
+.night .town [fill='#c5d585'] {
+  fill: #526987;
+}
+.night .town [fill='#ffdfa0'] {
+  fill: #c59b9e;
+}
+.night .town [fill='#98ba71'] {
+  fill: #33556b;
+}
+.night .town [fill='#739953'] {
+  fill: #28445f;
+}
+.night .town [fill='#b7ce77'] {
+  fill: #426778;
+}
+.night .town [stroke='#86a353'] {
+  stroke: #719992;
+}
+.night .town {
+  --lamps: 1;
+  --pine: #304160;
+  --trunk: #202638;
+  --wall: #b39bb1;
+  --wallShade: #88738f;
+  --roof: #a85971;
+  --roofEdge: #793d5d;
+  --door: #593e59;
+  --stack: #784c67;
+}
+.night .town [fill='#fead50'] {
+  fill: #eea162;
+}
+.night .town [stroke='#fead50'] {
+  stroke: #eea162;
+}
+.night .town [fill='#fffdf5'] {
+  fill: #f3e6dd;
+}
+.night .town [fill='#514442'] {
+  fill: #39334b;
+}
+.night .town [stroke='#514442'] {
+  stroke: #39334b;
+}
+.night .town [stroke='#674233'] {
+  stroke: #362941;
+}
+.night .town #town-f {
+  opacity: 0.78;
+}
+.night .skyButton:focus-visible {
+  outline-color: #ffe39f;
+}
+.night body {
+  background: #14162b;
+  color: #fff0dc;
+  --bg: #22253e;
+  --g: #c2bfd4;
+  --o: #fb8b57;
+}
+.night #app {
+  border-color: #424462;
+  box-shadow: 0 16px 60px #080c2563;
+}
+.night aside p {
+  color: #c1bfd2;
+}
+.night aside button:hover,
+.night aside button.sel {
+  background: #303353;
+}
+.night .brand {
+  color: #fff3cf;
+  text-shadow: 0 2px #28244788;
+}
+.night .intro {
+  color: #fff0d4;
+}
+.night .nav,
+.night .tile,
+.night .dock,
+.night .form input,
+.night .form textarea,
+.night .form select {
+  background: #2e314d;
+  border-color: #40435c;
+}
+.night .nav button,
+.night .tile .between {
+  color: #e2d6d2;
+}
+.night .nav button.on,
+.night .fish,
+.night .active,
+.night .heading svg {
+  color: #ffac74;
+}
+.night .nav .raised {
+  border-color: #2e314d;
+}
+.night .residents img {
+  border-color: var(--bg);
+  outline-color: #dd9c78;
+}
+.night .plus {
+  background: #493c4a;
+  color: #ffb578;
+}
+.night .soft,
+.night .tags span,
+.night .notice {
+  background: #4e3f4b;
+  color: #ffcc9f;
+}
+.night .tags span:nth-child(2) {
+  background: #344b50;
+  color: #cae8cf;
+}
+.night .counts div,
+.night .line {
+  border-color: #46455d;
+}
+.night .round,
+.night .gingham {
+  color: #4f3428;
+}
+.night .dock input {
+  background: #202339;
+}
+.night input::placeholder,
+.night textarea::placeholder {
+  color: #bab8ca;
+}
+.night .toast {
+  background: #ffe6c9;
+  color: #4f3428;
+}
+.night .form select {
+  color: inherit;
+}
+.night .star {
+  color: #ff978b;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .town .evening,
+  .town .daylight,
+  .town .clouds {
+    transition: opacity 0.65s;
+  }
+  .town path,
+  .town g,
+  .town use {
+    transition:
+      fill 0.55s,
+      stroke 0.55s;
+  }
+  body,
+  #app,
+  .nav,
+  .tile,
+  .brand,
+  .intro {
+    transition:
+      background-color 0.55s,
+      color 0.4s,
+      border-color 0.55s;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero .town * {
+    animation: none !important;
+    transition: none !important;
+  }
+  button {
+    transition: none;
+  }
+}
+
+.hero.banner {
+  height: auto;
+  aspect-ratio: 400/180;
+}
+@media (hover: hover) {
+  .skyButton:hover {
+    background: radial-gradient(circle, #fff4c841, transparent 70%);
+  }
+}
+.town-grain {
+  mix-blend-mode: multiply;
+}
+.hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.hero .town {
+  display: block;
+  max-width: none;
+}
+.hero .skyButton,
+.hero .showerButton {
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.hero .showerButton {
+  position: absolute;
+  left: 65%;
+  top: 46.5%;
+  width: 29%;
+  height: 37%;
+  z-index: 1;
+  border-radius: 30%;
+}
+.showerButton:focus-visible {
+  outline: 2px dashed #ffedd5;
+}
+.town .newYear,
+.town .winter,
+.town .meteor,
+.town .rainArt {
+  opacity: 0;
+}
+.town .newYear,
+.town .winter {
+  pointer-events: none;
+}
+.town[data-festival='lanterns'] .newYear,
+.town[data-festival='christmas'] .winter {
+  opacity: 1;
+}
+.town.showers .hats {
+  opacity: 0;
+}
+.town.showers .rainArt {
+  opacity: 1;
+}
+.town.showers .rainLines {
+  opacity: 0.45;
+}
+.town.showers .sun {
+  transform: translate(286px, 28px) scale(0.75);
+}
+.town.showers .moon {
+  transform: translate(286px, 28px) scale(0.85);
+}
+.hero .town.showers ~ .skyButton {
+  left: 64.5%;
+  top: 0;
+  width: 14%;
+  height: 27%;
+}
+.night .town.showers {
+  --rain-color: #c4d7f4;
+}
+.town.showers .clouds {
+  opacity: 0.73;
+  fill: #fff;
+}
+.night .town.showers .clouds {
+  opacity: 0.44;
+}
+.town.showers .fireflies {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .night .town:not(.showers) .meteor {
+    animation: townMeteor 30s linear infinite 5s;
+  }
+  .town.showers .rainLines {
+    animation: townRain 1s linear infinite;
+  }
+  .town .rainArt,
+  .town .moon,
+  .town .sun {
+    transition:
+      opacity 0.5s,
+      transform 0.5s;
+  }
+}
+@keyframes townMeteor {
+  0% {
+    opacity: 0;
+    transform: translate(325px, -5px);
+  }
+  1.5% {
+    opacity: 1;
+    transform: translate(282px, 19px);
+  }
+  3% {
+    opacity: 0.9;
+    transform: translate(239px, 43px);
+  }
+  4.5%,
+  100% {
+    opacity: 0;
+    transform: translate(196px, 67px);
+  }
+}
+@keyframes townRain {
+  to {
+    transform: translateY(69px);
+  }
+}
+
+.hero.banner .town.showers .sun,
+.hero.banner .town.showers .moon {
+  transform: translate(258px, 51px) scale(.72);
+}
